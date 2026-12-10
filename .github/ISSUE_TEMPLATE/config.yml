@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Upstream pokeemerald-expansion Docs
+    url: https://github.com/rh-hideout/pokeemerald-expansion/wiki
+    about: Reference documentation for the pokeemerald-expansion engine.

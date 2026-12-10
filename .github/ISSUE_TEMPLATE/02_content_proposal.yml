@@ -1,0 +1,24 @@
+name: Region / Map / Content Proposal
+description: Propose a town, route, dungeon, Pokédex entry, trainer, or Southeast Asia cultural detail.
+title: "[Design]: "
+labels: ["design"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Area
+      options:
+        - Town / City / Route Map
+        - Regional Pokédex & Encounters
+        - Story / Gym / Evil Team
+        - Music / Tileset / Sprites
+        - Gameplay / QoL Mechanics
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Proposal Details
+      placeholder: Describe the concept, Southeast Asian inspiration, gameplay role, and notes...
+    validations:
+      required: true
